@@ -12,12 +12,12 @@ bidmachine.io,466,DIRECT
 
 #AdMob
 
-#Replace the Publisher_ID below with your Admob Publisher ID
+google.com, pub-5681591815562472, DIRECT, f08c47fec0942fa0
 
 
 #Meta-Audience
 
-#Replace the Business_ID below with your Meta Business ID
+facebook.com, 1288812963363626, RESELLER, c3e20eee3f780d68
 
 
 #Add other networks if applicable
